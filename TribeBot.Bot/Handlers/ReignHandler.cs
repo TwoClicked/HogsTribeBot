@@ -18,7 +18,7 @@ namespace TribeBot.Bot.Handlers
         private readonly IGoogleSheetsDataStore _dataStore;
 
         private const ulong GuildId = 1109193500664287336;
-        private const ulong ReignOfficerRoleId = 1364209274322157639;
+        private const ulong ReignOfficerRoleId = 1222665812775534592;
         private const ulong VrSubmissionChannelId = 1429640756104265829;
         private const ulong OfficerLogChannelId = 1440211043820507217;
         private const ulong ReignParticipantRoleId = 1326014354331664435;
